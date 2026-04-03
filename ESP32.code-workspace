@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../ESP32"
+		},
+		{
+			"name": "Lchika",
+			"path": "../Lchika"
+		},
+		{
+			"name": "Wi-Fi",
+			"path": "."
+		}
+	],
+	"settings": {
+		"git.ignoreLimitWarning": true
+	}
+}
